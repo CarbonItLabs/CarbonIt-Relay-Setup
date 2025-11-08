@@ -58,6 +58,8 @@ sudo apt update && sudo apt upgrade
    ```
 
 ## 2.4. Git :
+   If you're coming from README.md of this repo, skip this step.
+
    Git is a version control tool. Use it to copy the CarbonIt repo.
 
    To Install :
@@ -67,6 +69,10 @@ sudo apt update && sudo apt upgrade
    To Verify :
    ```
    git --version
+   ```
+   To clone the repository :
+   ```
+   git clone https://github.com/CarbonItLabs/CarbonIt-Relay-Setup.git
    ```
 ## 2.5. Testing software :
    To test the relay connection, several tools will be used. Run this command.
