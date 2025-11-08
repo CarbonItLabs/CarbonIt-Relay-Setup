@@ -44,6 +44,9 @@ sudo apt update && sudo apt upgrade
    ```
    sudo systemctl status tor
    ```
+   If it shows this, Tor is active. 
+
+   ![Tor Status](./images/image-1.png)
 
 ## 2.3. aiohttp-socks :
    This is a python module with SOCKS connectivity features.
@@ -89,6 +92,10 @@ sudo apt update && sudo apt upgrade
 
    Comment the line that says 'OnionAddrRange'
 
+   The final file should look like this
+
+   ![Final torsocks file](./images/image-2.png)
+
 ## 2.6. curl
    Verify if curl came with your installation :
    ```
@@ -127,9 +134,9 @@ Your username will be the sudo profile you use now, check ip by running
 ```
 ip addr show
 ```
-(Usually on Number 2)and note the ip under enp0s3 or something which doesn't say 'lo'.
+(Usually on Number 2), and note the ip under enp0s3. Ignore the ones that say something like 'lo'.
 The ip format should be someting like 192.168.x.xx/24, Note that ip.
-![alt text](image-2.png)
+![ip command output](./images/image-2.png)
 In my case, username is carbonit_relay and ip is 192.168.1.xx
 
 ## Step 3. Tor setup
